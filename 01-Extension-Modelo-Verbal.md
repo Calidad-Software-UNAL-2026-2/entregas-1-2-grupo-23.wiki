@@ -1,17 +1,23 @@
 # Paso 1 — Extensión del Modelo Verbal
 
-> Recuerda: mínimo 1 funcionalidad adicional + 1 requisito de calidad
-> asociado, señalados explícitamente como decisión del equipo (no parte
-> del enunciado original).
+## Clarificaciones al modelo verbal
+
+**Usuarios, grupos y acceso.** Los usuarios del sistema son estudiantes, instructores y administradores. Las cuentas son creadas por los administradores, quienes también asignan el rol de cada usuario; no existe registro abierto. Cada usuario está asociado a una institución, de modo que el sistema puede atender a más de una institución manteniendo sus datos separados. Los estudiantes se organizan en grupos, cada grupo tiene uno o más instructores asignados, y un instructor puede estar a cargo de varios grupos. Los estudiantes no acceden de forma automática a todos los procedimientos: es el instructor quien habilita los módulos quirúrgicos para su grupo, de acuerdo con el nivel de experiencia de sus estudiantes. Los profesionales en ejercicio se atienden con el rol de estudiante, agrupados bajo un instructor.
+
+**Contenido y evaluación.** Los cinco procedimientos quirúrgicos mínimos son: apendicectomía, colecistectomía laparoscópica, reparación de hernia inguinal, cesárea y sutura de heridas. El contenido clínico de cada módulo es validado por los médicos del grupo multidisciplinario. Las métricas de rendimiento comprenden un conjunto común a todos los procedimientos (tiempo de ejecución, número de errores, precisión de los movimientos y uso correcto del instrumental) y métricas específicas de cada cirugía. Los estudiantes pueden repetir cada módulo cuantas veces deseen; todos los intentos quedan registrados y son visibles para el instructor. La revisión de las acciones del estudiante por parte del instructor se realiza a partir de las métricas y del registro de eventos de cada intento.
+
+**Retroalimentación.** La retroalimentación en tiempo real es automática y se presenta dentro del propio entorno virtual mediante indicadores visuales y sonoros, ante errores relevantes y al completar las etapas del procedimiento. La retroalimentación personalizada del instructor es posterior a la sesión, se realiza dentro de la aplicación y complementa la anterior. Consiste en comentarios escritos que el instructor asocia a cada intento del estudiante, de forma general o vinculados a momentos específicos de la reproducción de la sesión, y que el estudiante consulta desde su historial de intentos.
+
+**Plataforma y calidad.** El simulador funciona en visores de realidad virtual de uso común, tanto autónomos como conectados a un computador. El tiempo de carga inferior a 5 segundos se entiende como el de apertura de la aplicación, y el inferior a 2 segundos como el de carga de un procedimiento nuevo. Al llegar a las 2 horas continuas de uso, la sesión se finaliza guardando el progreso del estudiante, con un aviso previo. La protección de datos personales se rige por la normativa colombiana aplicable (Ley 1581 de 2012).
 
 ## Funcionalidad adicional propuesta por el equipo
 
-_(redactar en lenguaje natural, mismo nivel de formalidad que el modelo verbal)_
+Incorporar a "SurgicalSim" un módulo de **grabación de sesión**, que registra por completo cada intento del estudiante y permite reproducirlo posteriormente. Durante la práctica, el sistema almacena los movimientos del estudiante y de los instrumentos, así como los eventos relevantes del procedimiento. Una vez terminada la sesión, el estudiante y sus instructores pueden reproducir el intento, pausarlo, avanzarlo o retrocederlo, y observarlo desde distintos ángulos, incluida una vista externa a la del propio estudiante. Los instructores pueden dejar anotaciones asociadas a momentos específicos de la reproducción, que el estudiante consulta durante su revisión. Las sesiones grabadas solo son accesibles para el estudiante que las realizó, sus instructores y los administradores.
 
 ## Requisito de calidad asociado
 
-_(redactar aquí)_
+**Eficiencia de desempeño.** La grabación de la sesión no debe degradar la fluidez de la simulación. Con la grabación activa, el simulador debe mantener una tasa de frames no inferior a 72 fps durante al menos el 99 % de cada sesión, en los visores de referencia, de modo que grabar la práctica no genere latencia perceptible ni malestar en el usuario.
 
 ## Justificación de la decisión
 
-_(por qué el equipo consideró necesaria esta extensión)_
+Consideramos necesaria esta extensión porque la revisión posterior de la práctica con un instructor es una pieza central de la formación con simuladores quirúrgicos. El modelo verbal prevé que los instructores "revisen las acciones de los estudiantes", pero no define cómo, y las métricas por sí solas no permiten ver cómo se ejecutó un gesto ni en qué momento se cometió un error. La reproducción de la sesión da sustento a la retroalimentación personalizada y apoya el objetivo de aprender mediante la repetición sin riesgos. El requisito de eficiencia responde a una particularidad de la realidad virtual: una caída en la tasa de frames causa mareo y fatiga, lo que contradiría los requisitos de usabilidad del enunciado.
