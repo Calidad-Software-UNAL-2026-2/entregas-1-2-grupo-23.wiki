@@ -92,8 +92,46 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
 
+| # | Proceso del ciclo de vida | Tipo | RNF (/12) | Riesgos (/20) | Act. Críticas (/26) | Total afectaciones | % del total | % acumulado |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **Evaluación y control del proyecto (6.3.2)** | Estratégico | 12 | 20 | 0 | **32** | 9,7 % | 9,7 % |
+| 2 | **Planificación del proyecto (6.3.1)** | Estratégico | 12 | 19 | 0 | **31** | 9,4 % | 19,1 % |
+| 3 | **Medición (6.3.7)** | Apoyo | 11 | 20 | 0 | **31** | 9,4 % | 28,6 % |
+| 4 | **Gestión de riesgos (6.3.4)** | Estratégico | 7 | 20 | 0 | **27** | 8,2 % | 36,8 % |
+| 5 | **Gestión de la calidad (6.2.5)** | Estratégico | 12 | 6 | 0 | **18** | 5,5 % | 42,2 % |
+| 6 | **Verificación (6.4.9)** | Clave | 9 | 5 | 4 | **18** | 5,5 % | 47,7 % |
+| 7 | **Suministro (6.1.2)** | Estratégico | 12 | 3 | 2 | **17** | 5,2 % | 52,9 % |
+| 8 | **Def. requisitos de sistema/software (6.4.3)** | Clave | 12 | 3 | 1 | **16** | 4,9 % | 57,8 % |
+| 9 | **B1. Diseño del software (6.4.5)** | Clave (Rama B) | 11 | 4 | 0 | **15** | 4,6 % | 62,3 % |
+| 10 | **B2. Construcción del software (6.4.7)** | Clave (Rama B) | 11 | 4 | 0 | **15** | 4,6 % | 66,9 % |
+| 11 | **A2. Producción de contenido 3D (6.4.7)** | Clave (Rama A) | 4 | 4 | 7 | **15** | 4,6 % | 71,4 % |
+| 12 | **Aseguramiento de la calidad (6.3.8)** | Apoyo | 12 | 2 | 0 | **14** | 4,3 % | 75,7 % |
+| 13 | **Def. necesidades y req. de interesados (6.4.2)** | Clave | 7 | 4 | 1 | **12** | 3,6 % | **79,3 %** |
+| 14 | **Definición de la arquitectura (6.4.4)** | Clave | 5 | 3 | 2 | **10** | 3,0 % | **82,4 %** |
+| 15 | **Transición (6.4.10)** | Clave | 4 | 2 | 4 | **10** | 3,0 % | 85,4 % |
+| 16 | **Validación con usuarios (6.4.11)** | Clave | 3 | 3 | 3 | **9** | 2,7 % | 88,1 % |
+| 17 | **Gestión de la infraestructura (6.2.2)** | Apoyo | 5 | 3 | 0 | **8** | 2,4 % | 90,6 % |
+| 18 | **Integración (6.4.8)** | Clave | 5 | 2 | 1 | **8** | 2,4 % | 93,0 % |
+| 19 | **Gestión de la configuración (6.3.5)** | Apoyo | 3 | 3 | 0 | **6** | 1,8 % | 94,8 % |
+| 20 | **Gestión de recursos humanos (6.2.4)** | Apoyo | 3 | 2 | 0 | **5** | 1,5 % | 96,4 % |
+| 21 | **A3. Validación clínica del contenido (6.4.11)** | Clave (Rama A) | 1 | 3 | 1 | **5** | 1,5 % | 97,9 % |
+| 22 | **A1. Diseño clínico (6.4.5)** | Clave (Rama A) | 1 | 2 | 1 | **4** | 1,2 % | 99,1 % |
+| 23 | **Gestión de la información (6.3.6)** | Apoyo | 2 | 1 | 0 | **3** | 0,9 % | 100,0 % |
+| **Total acumulado** | | | **164** | **138** | **27*** | **329** | **100 %** | |
+
+**Comportamiento de la curva 80/20:** los primeros **13 procesos (56,5 %)** acumulan el **79,3 %** de las afectaciones (y con el puesto 14 se llega al **82,4 %**). No se cumple una concentración extrema en 4 o 5 procesos porque los procesos estratégicos y de apoyo actúan transversalmente sobre casi todos los RNF y riesgos.
+
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
-| | | |
+| **Evaluación y control del proyecto (6.3.2)** | **Calidad / Riesgos / Ruta crítica** *(transversal)* | Ocupa el **#1 del análisis de Pareto** (32 afectaciones: 12 RNF, 20 riesgos en seguimiento y control transversal de los hitos H1–H6). Al trabajar con dos ramas paralelas (contenido clínico-3D y software) donde la Rama B queda a solo 3 días de la ruta crítica, una falla en este proceso sería la **causa raíz** de detectar tarde los desvíos en las puertas H1–H6, bloquear la integración en H3a/H3b y no activar a tiempo las acciones correctivas ni los planes de contingencia. |
+| **Medición (6.3.7)** | **Calidad / Riesgos** *(y soporte a ruta crítica)* | Ocupa el **#3 del ranking global** (31 afectaciones: 11 RNF medibles y el monitoreo de los disparadores de los 20 riesgos). Casi todos los requisitos de calidad de SurgicalSim tienen umbrales cuantitativos (≥ 72 FPS, carga < 5 s y ≤ 2 s, SUS ≥ 80, disponibilidad ≥ 95 %) y cada riesgo depende de un disparador medible. Sin un proceso formal de medición, es imposible comprobar objetivamente el cumplimiento de los RNF ni activar a tiempo las contingencias, y tampoco se podrían cerrar las actividades críticas de Verificación y Validación. |
+| **Verificación (6.4.9)** | **Calidad / Riesgos / Ruta crítica** | Ocupa el **#6 del ranking global** (18 afectaciones) y es el **#1 entre los procesos clave/misionales que impactan simultáneamente los tres frentes**: 9 RNF medibles, 5 riesgos (`RSG-02`, `RSG-05`, `RSG-10`, `RSG-16`, `RSG-18`) y 4 actividades de ruta crítica con holgura cero (`ACT-42`, `ACT-43`, `ACT-45`, `ACT-46` hasta H4). Funciona como la puerta técnica obligatoria antes del piloto con usuarios (H5): si falla, pueden liberarse defectos graves (mareo por caídas < 72 FPS, fallos de seguridad o incumplimiento de protocolos clínicos) que invalidarían la validación y retrasarían directamente la entrega. |
+
+### Nota sobre por qué no se eligen 6.3.4 ni 6.3.1
+
+Aunque en el conteo de Pareto **Planificación del proyecto (6.3.1)** (#2, con 31 afectaciones) y **Gestión de riesgos (6.3.4)** (#4, con 27 afectaciones) aparecen entre los primeros lugares, **se excluyen de la selección del Paso 7** porque ambos ya cuentan con su ejercicio completo de *tailoring* normativo (ISO/IEC/IEEE 12207:2017 y CMMI, con citas textuales y narrativa de implementación):
+
+* **Gestión de riesgos (6.3.4)** se desarrolló íntegramente en el **Paso 5** (`05a-Intro-Gestion-Riesgos`)[11][12].
+* **Planificación del proyecto (6.3.1)** se desarrolló en el **Paso 6** (`06a-Intro-Estimacion`) y el Paso 4[13].
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
