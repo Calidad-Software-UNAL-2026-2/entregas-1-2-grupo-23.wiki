@@ -8,7 +8,7 @@ El modelo verbal plantea la práctica y repetición de procedimientos sin riesgo
 
 ## Requisito de calidad asociado
 
-**Adecuación funcional — corrección funcional (ISO/IEC 25010:2023).**
+**Adecuación funcional — corrección funcional (ISO/IEC 25010:2011).**
 
 Cada complicación simulada debe comportarse según un protocolo clínico validado por un médico especialista. El 100 % de los escenarios de complicaciones debe contar con la aprobación de revisión clínica antes de liberarse a los estudiantes, y el comportamiento del simulador ante cada decisión del usuario debe coincidir con el protocolo en el 100 % de los casos de prueba definidos (RNF-12).
 

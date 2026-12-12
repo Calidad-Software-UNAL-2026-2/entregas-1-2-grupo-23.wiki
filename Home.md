@@ -8,15 +8,16 @@ para navegar entre secciones.
 Cada uno de los cinco integrantes debe liderar y poder defender **un**
 ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
-Registren aquí el reparto antes de empezar.
+
+Reparto de los ejercicios:
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+| Jerónimo Olaya Saldarriaga (OLAYA1025) | Paso 5 — gestión de riesgos ([[05a-Intro-Gestion-Riesgos]]) |
+| Pamela Escobar Palacio (PamelaEscobarPalacio) | Paso 6 — estimación, cronograma y presupuesto ([[06a-Intro-Estimacion]]) |
+| Samuel Palomino (spalominor) | Paso 7 — proceso 1: Evaluación y control del proyecto ([[07c-Proceso-Evaluación-y-Control-del-Proyecto]]) |
+| Alejandro Arias Orozco (alariaso) | Paso 7 — proceso 2: Medición ([[07d-Proceso-Medición]]) |
+| Samuel Fernando Sosa Medina (samfersosa) | Paso 7 — proceso 3: Verificación ([[07e-Proceso-Verificación]]) |
 
 ## Estado de la entrega
 
@@ -47,29 +48,14 @@ Registren aquí el reparto antes de empezar.
 
 La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Project. Las páginas nuevas tienen el prefijo `E2-` y están en la sección **Entrega 2** del menú lateral.
 
-> **El repositorio cambió de nombre: ahora es `entregas-1-2-grupo-23`,** porque aquí se trabajan las Entregas 1 y 2, que se califican juntas. Todo el contenido, los issues, la wiki y el Project siguen igual, y GitHub redirige el nombre anterior. Cada integrante debe actualizar su clon local con:
->
-> ```
-> git remote set-url origin https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-23.git
-> ```
-
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
+| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | 🟨 |
 | 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
-| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
-| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
-| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
-
-**Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
-
-| Versión | Fecha | Secciones que cambiaron | Por qué |
-|---|---|---|---|
-| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
-| 2.0 | | | |
-
-**Paso 6 — revisión cruzada.** Antes de consolidar el PMP, cada artefacto lo revisa un integrante distinto de quien lo elaboró. Dejen evidencia de esa revisión: comentarios en los issues o commits de verificación en las páginas de la wiki.
+| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | 🟨 |
+| 3 | KPI de cada proceso crítico | [[E2-03b-KPI-Evaluacion-y-Control-del-Proyecto]], [[E2-03c-KPI-Medicion]], [[E2-03d-KPI-Verificacion]] (molde: [[E2-03a-Molde-KPI-Proceso]]) | 🟨 |
+| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | 🟨 |
+| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | 🟨 |
+| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | 🟨 |
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier integrante debe poder explicar cualquier medida, KPI o parte del ciclo PDCA en la sustentación.

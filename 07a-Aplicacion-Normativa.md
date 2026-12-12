@@ -90,7 +90,7 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
-A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
+A partir de las tres tablas anteriores se ordenan los procesos por número de afectaciones (principio de Pareto) y se seleccionan tres que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
 
 | # | Proceso del ciclo de vida | Tipo | RNF (/12) | Riesgos (/20) | Act. Críticas (/26) | Total afectaciones | % del total | % acumulado |
 |---|---|---|---|---|---|---|---|---|
@@ -117,7 +117,9 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 | 21 | **A3. Validación clínica del contenido (6.4.11)** | Clave (Rama A) | 1 | 3 | 1 | **5** | 1,5 % | 97,9 % |
 | 22 | **A1. Diseño clínico (6.4.5)** | Clave (Rama A) | 1 | 2 | 1 | **4** | 1,2 % | 99,1 % |
 | 23 | **Gestión de la información (6.3.6)** | Apoyo | 2 | 1 | 0 | **3** | 0,9 % | 100,0 % |
-| **Total acumulado** | | | **164** | **138** | **27*** | **329** | **100 %** | |
+| **Total acumulado** | | | **164** | **138** | **27\*** | **329** | **100 %** | |
+
+\* Son 27 asignaciones para 26 actividades críticas: ACT-54 (acta de entrega final) se cuenta tanto en Suministro como en Transición. El total de 329 suma las tres columnas tal como están.
 
 **Comportamiento de la curva 80/20:** los primeros **13 procesos (56,5 %)** acumulan el **79,3 %** de las afectaciones (y con el puesto 14 se llega al **82,4 %**). No se cumple una concentración extrema en 4 o 5 procesos porque los procesos estratégicos y de apoyo actúan transversalmente sobre casi todos los RNF y riesgos.
 
@@ -127,11 +129,11 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 | **Medición (6.3.7)** | **Calidad / Riesgos** *(y soporte a ruta crítica)* | Ocupa el **#3 del ranking global** (31 afectaciones: 11 RNF medibles y el monitoreo de los disparadores de los 20 riesgos). Casi todos los requisitos de calidad de SurgicalSim tienen umbrales cuantitativos (≥ 72 FPS, carga < 5 s y ≤ 2 s, SUS ≥ 80, disponibilidad ≥ 95 %) y cada riesgo depende de un disparador medible. Sin un proceso formal de medición, es imposible comprobar objetivamente el cumplimiento de los RNF ni activar a tiempo las contingencias, y tampoco se podrían cerrar las actividades críticas de Verificación y Validación. |
 | **Verificación (6.4.9)** | **Calidad / Riesgos / Ruta crítica** | Ocupa el **#6 del ranking global** (18 afectaciones) y es el **#1 entre los procesos clave/misionales que impactan simultáneamente los tres frentes**: 9 RNF medibles, 5 riesgos (`RSG-02`, `RSG-05`, `RSG-10`, `RSG-16`, `RSG-18`) y 4 actividades de ruta crítica con holgura cero (`ACT-42`, `ACT-43`, `ACT-45`, `ACT-46` hasta H4). Funciona como la puerta técnica obligatoria antes del piloto con usuarios (H5): si falla, pueden liberarse defectos graves (mareo por caídas < 72 FPS, fallos de seguridad o incumplimiento de protocolos clínicos) que invalidarían la validación y retrasarían directamente la entrega. |
 
-### Nota sobre por qué no se eligen 6.3.4 ni 6.3.1
+### Nota sobre por qué no se eligen 6.3.4, 6.3.1 ni 6.2.5
 
 Aunque en el conteo de Pareto **Planificación del proyecto (6.3.1)** (#2, con 31 afectaciones) y **Gestión de riesgos (6.3.4)** (#4, con 27 afectaciones) aparecen entre los primeros lugares, **se excluyen de la selección del Paso 7** porque ambos ya cuentan con su ejercicio completo de *tailoring* normativo (ISO/IEC/IEEE 12207:2017 y CMMI, con citas textuales y narrativa de implementación):
 
-* **Gestión de riesgos (6.3.4)** se desarrolló íntegramente en el **Paso 5** (`05a-Intro-Gestion-Riesgos`)[11][12].
-* **Planificación del proyecto (6.3.1)** se desarrolló en el **Paso 6** (`06a-Intro-Estimacion`) y el Paso 4[13].
+* **Gestión de riesgos (6.3.4)** se desarrolló íntegramente en el **Paso 5** (`05a-Intro-Gestion-Riesgos`).
+* **Planificación del proyecto (6.3.1)** se desarrolló en el **Paso 6** (`06a-Intro-Estimacion`) y el Paso 4.
 
-> Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
+**Gestión de la calidad (6.2.5)** ocupa el #5 con 18 afectaciones, empatada con Verificación (#6). Se elige Verificación por tres razones: es el único de los dos con actividades de la ruta crítica (4, con holgura cero), no solo con RNF y riesgos; es el proceso que ejecuta los criterios de calidad antes de H4, de modo que un fallo allí es una causa directa de defectos que llegan al piloto; y 6.2.5 queda cubierta por el plan de calidad de la Entrega 2 (objetivos de calidad, medidas de producto y de uso, KPI de proceso y ciclo de mejora), que cumple las actividades de planificar y evaluar la gestión de la calidad y de tomar acciones correctivas y preventivas.
