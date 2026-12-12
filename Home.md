@@ -36,7 +36,7 @@ Registren aquí el reparto antes de empezar.
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | 🟨 |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | 🟨 |
 | 7 | Caracterización de cada proceso | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | 🟨 |
-| 8 | PMP | [[08a-PMP]] | ⬜ |
+| 8 | PMP | [[08a-PMP]] | 🟨 |
 | 8 | Contrato | [[08b-Contrato]] | ⬜ |
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier
