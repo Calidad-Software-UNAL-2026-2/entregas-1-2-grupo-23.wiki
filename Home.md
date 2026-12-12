@@ -29,7 +29,7 @@ Registren aquí el reparto antes de empezar.
 | 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ⬜ |
 | 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | 🟨 |
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | 🟨 |
-| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ⬜ |
+| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | 🟨 |
 | 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ⬜ |
 | 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ⬜ |
