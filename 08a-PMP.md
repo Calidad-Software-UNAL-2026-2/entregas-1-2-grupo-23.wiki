@@ -10,7 +10,7 @@
 |---|---|
 | Nombre del proyecto | SurgicalSim: simulador de cirugía en realidad virtual |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador y versión | PMP-SurgicalSim v1.0, línea base de la Entrega 1 |
+| Identificador y versión | PMP-SurgicalSim v2.0, actualización de la Entrega 2 (plan de calidad). La línea base de la Entrega 1 es la v1.0 |
 | Organización emisora | Consultora proveedora, Grupo 23 (curso de Calidad de Software, Universidad Nacional de Colombia, Sede Medellín, 2026-2) |
 | Cliente | Universidad Nacional de Medicina |
 | Fecha de emisión | Fecha de la primera publicación de esta página en la wiki (queda en el historial de la wiki) |
@@ -33,8 +33,9 @@ La norma exige que la firmen quienes revisan y aprueban el PMP.
 | Versión | Fecha | Páginas o secciones cambiadas | Descripción |
 |---|---|---|---|
 | 1.0 | Fecha de publicación de esta página | Todas | Primera versión: consolida los Pasos 1 a 7 de la Entrega 1. No hay versiones anteriores. |
+| 2.0 | Fecha de publicación de esta versión (el commit en la wiki la fija) | Portada; 1.2; 4.2 (reescrita); 6.5; 6.7; 8.6; 8.7; 8.8; 8.9; 10.1; 10.3; este historial | Entrega 2: incorpora el plan de calidad. Cierra la brecha del plan de mejora de procesos (4.2) con los KPI de los tres procesos críticos, el ciclo PDCA y las cinco prácticas de mejora continua; agrega a 6.5, 8.6, 8.7 y 8.9 las medidas de calidad de producto y de calidad en uso; incorpora al procedimiento de verificación el formulario de defecto que salió del ciclo PDCA; y agrega a 6.7 el formato de lecciones aprendidas. No cambia el cronograma, el presupuesto ni el contrato. |
 
-El historial de la página en la wiki conserva cada cambio con su autor y su fecha. La Entrega 2 actualizará este PMP sobre esta misma página y agregará aquí una fila por cada revisión.
+El historial de la página en la wiki conserva cada cambio con su autor y su fecha; la columna «Páginas o secciones cambiadas» de esta tabla debe coincidir con las diferencias entre las versiones de la wiki. Cada nueva revisión agrega una fila.
 
 ## Prefacio
 
@@ -151,7 +152,7 @@ El costo base es de $770,4 millones (mano de obra más $152,2 millones de costos
 
 Este PMP es un documento vivo. Se actualiza de dos maneras:
 
-- **Programada:** en cada hito (H1 a H6), el Gerente revisa el plan junto con el registro de riesgos y el estado de las líneas base, y propone los cambios. La Entrega 2 del curso agrega el plan de calidad y actualiza este PMP.
+- **Programada:** en cada hito (H1 a H6), el Gerente revisa el plan junto con el registro de riesgos y el estado de las líneas base, y propone los cambios. La Entrega 2 del curso agregó el plan de calidad y actualizó este PMP (versión 2.0).
 - **No programada:** cuando una solicitud de cambio aprobada (sección 6.2), un riesgo materializado o la recalibración tras el primer procedimiento (RSG-14) alteran el alcance, el cronograma o el costo.
 
 Cada versión se publica en la wiki, que conserva el historial con el autor y la fecha. El número de versión y la descripción del cambio se registran en el historial de cambios del comienzo. Un cambio al PMP lo propone cualquier líder, lo revisa otro integrante y lo aprueba el Gerente; si afecta lo pactado con la Universidad, se tramita además como cambio del contrato. La página de la wiki es la línea base del PMP, y las líneas base de H1, H2, H3a y H6 se congelan según la sección 8.4.
@@ -227,9 +228,17 @@ Por qué este modelo: el dominio tiene dos tipos de trabajo distintos (contenido
 
 ### 4.2 Plan de mejora de procesos
 
-**Brecha.** Este PMP no contiene un plan para evaluar periódicamente el proyecto, detectar áreas de mejora y aplicarlas, que es lo que pide la norma.
+El proyecto mejora sus procesos en tres niveles, de lo pequeño a lo formal. El detalle está en las páginas de la Entrega 2 y aquí se resume lo que obliga al Gerente y a los líderes.
 
-Lo que existe como base: las revisiones de cada hito ya incluyen una revisión del proceso (sección 6), la recalibración tras el primer procedimiento (RSG-14) es una mejora planificada, y los ciclos de retroalimentación del modelo corrigen defectos de producto. Falta la definición de indicadores de proceso, de la relación con el análisis de causa raíz de problemas recurrentes y de cómo se estandarizan las mejoras. Ese contenido es el objeto de la Entrega 2 (medidas y KPI de procesos, ciclo PDCA y prácticas de mejora continua) y se incorporará a esta sección al actualizar el PMP.
+**1. Indicadores de proceso (KPI).** Los tres procesos críticos de la Entrega 1 tienen objetivo GQM, preguntas, KPI, meta y umbral de alerta: Evaluación y control del proyecto ([[E2-03b-KPI-Evaluacion-y-Control-del-Proyecto]]), Medición ([[E2-03c-KPI-Medicion]]) y Verificación ([[E2-03d-KPI-Verificacion]]). Son 9 KPI. El Líder de calidad y verificación los calcula cada semana (en el informe de métricas de 8.7) y los presenta en la reunión de seguimiento.
+
+**2. Prácticas de mejora continua.** Cinco hábitos que mejoran el proceso en pasos pequeños ([[E2-05a-Practicas-Mejora-Continua]]): revisión por pares con lista de verificación, pruebas de desempeño automatizadas en cada *build*, retrospectiva al cerrar cada lote y cada hito, formulario de defecto con regla de prioridad, e informe semanal de métricas con doble revisión.
+
+**3. Ciclo PDCA.** Cuando un KPI cruza su umbral de alerta, el Gerente abre un ciclo PDCA con un issue que registra el KPI, la línea base y el responsable. El ciclo sigue el formato de [[E2-04a-Ciclo-PDCA]]: diagrama de Ishikawa, cinco porqués, hipótesis de causa raíz, plan de acción con plazo, prueba a pequeña escala, nueva medición y decisión de estandarizar. Se abre un ciclo cuando el KPI sigue en alerta en dos mediciones consecutivas, o de inmediato si la desviación afecta una puerta de hito o un riesgo de nivel Alto. Solo se admite un ciclo abierto por proceso a la vez.
+
+**Estandarización.** Lo que funciona en un ciclo se incorpora a la definición del proceso (07c, 07d o 07e), a este PMP o a las plantillas, y la versión se anota en el historial de cambios. El ciclo simulado de la Entrega 2 (verificación, tiempo de ciclo de corrección) ya cambió dos cosas: el formulario de defecto en 8.9 y el dato de apoyo del KPI-3 de Verificación.
+
+**Limitación.** Las metas y umbrales de los KPI son decisiones del equipo sin datos históricos propios, y el ciclo simulado usa valores simulados. Se recalibran al cerrar el primer lote (P1), junto con las estimaciones (RSG-14).
 
 ### 4.3 Plan de infraestructura
 
@@ -467,6 +476,14 @@ Frecuencia de reporte de costos: semanal para el equipo directivo y por hito par
 
 La política de calidad se deriva de los 12 requisitos no funcionales y del requisito de corrección clínica. El aseguramiento de la calidad se detalla en 8.6. Incluye verificación y validación (8.9), revisiones conjuntas (8.8) y medición (8.7).
 
+**Plan de calidad (Entrega 2).** El control de calidad se hace desde tres perspectivas:
+
+- **Producto:** 6 características de la ISO/IEC 25010:2011 (adecuación funcional, eficiencia de desempeño, usabilidad, fiabilidad, seguridad y mantenibilidad) y 13 medidas de la ISO/IEC 25023:2016 con su umbral ([[E2-01a-Seleccion-Caracteristicas]]; issues `[CAR-XX]` y `[MED-XX]`).
+- **Calidad en uso:** 4 características de la ISO/IEC 25010:2011 y 4 medidas de la ISO/IEC 25022:2016 sobre 4 escenarios de uso ([[E2-02a-Calidad-En-Uso]]).
+- **Proceso:** 9 KPI de los tres procesos críticos (4.2).
+
+Cuatro medidas de producto provienen de necesidades implícitas que la Entrega 1 no recogió. Su registro no cambia la línea base de requisitos; en H1 se decide si alguna conviene convertirla en requisito, por la vía del control de cambios (6.2).
+
 La evaluación de proveedores se limita a los proveedores de insumos (visores, licencias y nube): se verifica compatibilidad con los visores de referencia y condiciones de licencia antes de comprar. No hay proveedores que aporten productos de trabajo (6.6).
 
 ### 6.6 Plan de gestión de subcontratistas
@@ -482,7 +499,9 @@ Parcial. El cierre está en el cronograma: despliegue (ACT-50), manuales (ACT-51
 - **Reasignación del personal:** cada persona se libera al cerrar su última actividad (sección 5.1.3).
 - **Informe final** con los objetivos logrados, la comparación entre lo planeado y lo real y las lecciones aprendidas.
 
-Brecha: no hay una sesión de cierre con el equipo ni una plantilla de lecciones aprendidas definida; se sumarán en la actualización de la Entrega 2 junto con el plan de mejora (4.2).
+**Lecciones aprendidas.** Se registran con el formato de la retrospectiva (práctica PR-03 de [[E2-05a-Practicas-Mejora-Continua]]): qué funcionó, qué no y qué acción se adopta, con responsable y plazo. Se hacen al cerrar cada lote y cada hito, y el informe final las reúne. Cada ciclo PDCA aporta además una lección, como la de [[E2-04a-Ciclo-PDCA]].
+
+Brecha: no hay una sesión de cierre con el equipo definida con fecha y participantes.
 
 ---
 
@@ -579,11 +598,15 @@ Brecha: no hay un plan de publicidad ni de mercadeo. Queda fuera del alcance del
 
 El aseguramiento de la calidad verifica que el trabajo cumpla los planes y los estándares: la política de calidad, los criterios de aceptación de 4.5 y la regla de aprobación clínica. Antes de cada hito, el Líder de calidad y otro integrante revisan los productos con una lista de chequeo y deciden si se aprueba la puerta. El aseguramiento se apoya en la revisión cruzada, la verificación (8.9), la medición (8.7) y los registros de la configuración (8.4). Las no conformidades se registran como issues con responsable y plazo.
 
+Con la Entrega 2, el aseguramiento de la calidad revisa también los KPI de proceso (4.2): un KPI en alerta es un hallazgo que el Líder de calidad lleva a la reunión de seguimiento. La lista de salida de cada hito (KPI-3 de [[E2-03b-KPI-Evaluacion-y-Control-del-Proyecto]]) hace parte de la lista de chequeo.
+
 Brecha: la lista de chequeo de aseguramiento de la calidad y los procedimientos de auditoría no están elaborados como documento propio.
 
 ### 8.7 Medición
 
 El proceso está en [[07d-Proceso-Medición]]. Las necesidades de información salen de los requisitos no funcionales, del registro de riesgos y de las decisiones de cada hito, ordenadas por riesgo: primero los FPS y el mareo (RSG-05), la corrección clínica (RSG-02), el SUS (RSG-11) y el atraso de la rama A (RSG-07). Cada medida tiene nombre, unidad, umbral, método y frecuencia. Las medidas de producto son FPS, tiempos de carga, SUS, disponibilidad y cobertura de pruebas. Las de proyecto son el avance de las actividades, el esfuerzo, el costo, el SPI y el CPI (6.3). Los datos se capturan sobre un *build* congelado, los toma una persona y los revisa otra, se guardan versionados y se informan antes de las reuniones semanales y de cada hito. Responsable: Líder de calidad y verificación.
+
+**Plan de medición de la calidad (Entrega 2).** Se suman a las medidas anteriores las 13 medidas de producto ([[E2-01a-Seleccion-Caracteristicas]]), las 4 de calidad en uso ([[E2-02a-Calidad-En-Uso]]) y los 9 KPI de proceso ([[E2-03b-KPI-Evaluacion-y-Control-del-Proyecto]], [[E2-03c-KPI-Medicion]] y [[E2-03d-KPI-Verificacion]]). Las medidas de producto se toman por lote (P1 a P5) y completas en H4; las de calidad en uso, en el piloto (H5), salvo la de salud, que se adelanta con sesiones internas en H4; los KPI, cada semana. Ninguna se ha medido todavía: los valores de [[E2-04a-Ciclo-PDCA]] son simulados.
 
 ### 8.8 Revisiones y auditorías
 
@@ -594,6 +617,7 @@ El proceso está en [[07d-Proceso-Medición]]. Las necesidades de información s
 | Revisión conjunta con el cliente | En H1, H2, H3a, H5 y H6 | Gerente, líder del área y representante de la Universidad |
 | Revisión de pares | Documentos críticos (requisitos, arquitectura, planes de prueba) | Otro integrante, con lista de chequeo |
 | Revisión clínica | Por lote P1 a P5 y por complicación | Validador del cliente |
+| Retrospectiva | Al cerrar cada lote (P1 a P5) y cada hito | Todo el equipo; las acciones quedan como issues (PR-03) |
 | Revisión conjunta de H2 | Antes de aprobar H2 | Líderes de ambas ramas |
 
 Brecha: no hay auditorías planificadas de calidad ni auditorías del cliente más allá de las revisiones de hito. No se identificaron agencias externas que aprueben o regulen algún producto, y la certificación oficial está fuera de alcance.
@@ -605,6 +629,8 @@ La verificación se detalla en [[07e-Proceso-Verificación]]. En resumen:
 - **Verificación** (H4): confirma que el sistema integrado cumple lo especificado. Alcance: los 33 RF, los RNF medibles y el contrato de contenido. Técnicas: inspección y revisión para documentos y protocolos, pruebas dinámicas para funciones, desempeño, carga, seguridad y disponibilidad, y demostración con el validador clínico. Se prioriza por riesgo: primero los FPS, la corrección clínica y la seguridad. Las pruebas de desempeño se corren sobre cada lote P1 a P5 a medida que se entrega, para no descubrir un problema al final. Resultado: informe de verificación y matriz de trazabilidad (ACT-46).
 - **Validación con usuarios** (H5): confirma que el sistema sirve para su uso previsto. Es un piloto con estudiantes, instructores y administradores de la Universidad, con el cuestionario SUS ≥ 80 (ACT-47 a ACT-49).
 - **Validación clínica** (H3a): aprobación de cada escenario por los médicos del cliente.
+
+**Registro de defectos.** Todo defecto se registra con el formulario «Defecto», con requisito, severidad, semilla, visor y SDK, *build*, versión del protocolo, pasos y evidencia. Un reporte incompleto se devuelve antes de asignarse. Los defectos de protocolo clínico (RNF-12) y de FPS (RNF-04) tienen prioridad. Esta regla salió del ciclo PDCA de [[E2-04a-Ciclo-PDCA]] y apoya el KPI-3 de [[E2-03d-KPI-Verificacion]].
 
 La verificación se hace antes de la validación: no se lleva al piloto un sistema que se cae o produce mareo. Independencia: no hay un equipo independiente de verificación; el Líder de calidad y los ingenieros de QA no construyen el producto, y la revisión cruzada compensa la falta de independencia total. Automatización: el perfilador de Unity y las pruebas automatizables donde sea viable; las pruebas de usabilidad, clínicas y de mareo no se automatizan.
 
@@ -644,7 +670,7 @@ Estados: **Completa** (hay contenido suficiente en los pasos 1 a 7 o en este pla
 | 2 Referencias | 5.2 | Parcial | Faltan autor, fecha y vía de acceso de cada referencia |
 | 3 Definiciones | 5.3 | Completa | Esta página |
 | 4.1 Modelo de procesos | 5.4.1 | Completa | 03a, 04c |
-| 4.2 Plan de mejora de procesos | 5.4.2 | **Brecha** | Entrega 2 |
+| 4.2 Plan de mejora de procesos | 5.4.2 | Parcial | KPI, PDCA y prácticas (E2-03b a E2-05a); las metas y umbrales no tienen datos históricos y se recalibran con P1 |
 | 4.3 Plan de infraestructura | 5.4.3 | Parcial | 06b; faltan instalaciones físicas |
 | 4.4 Métodos, herramientas y técnicas | 5.4.4 | Completa | 02, 05, 06, 07 |
 | 4.5 Plan de aceptación del producto | 5.4.5 | Completa | RNF, contrato |
@@ -695,13 +721,13 @@ Estados: **Completa** (hay contenido suficiente en los pasos 1 a 7 o en este pla
 
 | Brecha | Se cierra con | Cuándo |
 |---|---|---|
-| Plan de mejora de procesos (4.2) | KPI de procesos, ciclo PDCA y prácticas de mejora continua | Entrega 2 |
+| Calibración de metas y umbrales de los KPI (4.2) | Recalibración con los datos reales del lote P1 | Tras ACT-18 |
 | Planes adicionales: SEMP y SDP (9) | Se decide con el cliente si el contrato los exige; el contenido de la arquitectura y la verificación los reemplaza parcialmente | H2 |
 | Criterios y calibración del valor ganado (6.3, 6.4) | Primera calibración al terminar P1 | Tras ACT-15 y ACT-18 |
 | Lista de chequeo de aseguramiento de la calidad y auditorías (8.6, 8.8) | El Líder de calidad la prepara | Antes de H1 |
 | Lista maestra de documentos (8.5.1) | El Líder de configuración la prepara | Antes de H1 |
 | Plan de capacitación y adquisiciones completos (5.1.3, 5.1.4, 5.2.5) | Gerente y Líder de configuración | Antes de las compras (semana 2) |
-| Cierre: lecciones aprendidas (6.7) | Plantilla en la Entrega 2 | Entrega 2 |
+| Cierre: sesión de cierre con el equipo (6.7) | El Gerente fija fecha y participantes | Antes de ACT-54 |
 
 ---
 
