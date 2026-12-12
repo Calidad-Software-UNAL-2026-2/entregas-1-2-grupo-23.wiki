@@ -1,4 +1,6 @@
-# Paso 7b — Molde de Caracterización de Proceso
+# Paso 7c — Caracterización del proceso: Evaluación y control del proyecto (ISO/IEC/IEEE 12207:2017, 6.3.2)
+
+**Líder del ejercicio de tailoring del Paso 7 (Evaluación y control del proyecto):** Samuel Palomino
 
 ## 1. Identificación del proceso
 
