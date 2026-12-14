@@ -37,7 +37,7 @@ La norma exige que la firmen quienes revisan y aprueban el PMP.
 
 ## Prefacio
 
-Este documento es el plan de gestión del proyecto SurgicalSim, que la consultora ejecutará para la Universidad Nacional de Medicina durante 12 meses. Describe qué se entrega, cómo se organiza el trabajo, cuánto cuesta, cuándo termina y cómo se controla. Está dirigido a tres lectores: el equipo de la consultora, que lo usa para trabajar; la Universidad, que lo usa para verificar lo que se le promete; y los evaluadores de la entrega, que lo usan para comprobar la aplicación de la norma. El contrato [[08b-Contrato]] fija los compromisos legales y económicos que este plan sostiene.
+Este documento es el plan de gestión del proyecto SurgicalSim, que la consultora ejecutará para la Universidad Nacional de Medicina durante 12 meses. Describe qué se entrega, cómo se organiza el trabajo, cuánto cuesta, cuándo termina y cómo se controla. Está dirigido al equipo de la consultora (nosotros), que lo usa para trabajar y a la Universidad Nacional de Medicina, que lo usa para verificar lo que se le promete. El contrato [[08b-Contrato]] fija los compromisos legales y económicos que este plan sostiene.
 
 Contexto académico: el cliente, el equipo de 16 personas y las fechas de 2027 son parte de un ejercicio. Lo simulado se declara en la sección 10.
 
