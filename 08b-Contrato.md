@@ -439,7 +439,5 @@ La verificación del contrato es una actividad de la norma. Esta tabla confirma 
 
 ## Limitaciones de este modelo
 
-- Es un ejercicio académico: ni el Cliente ni el Proveedor son personas jurídicas reales, y ningún abogado lo ha revisado.
 - El margen del 10 %, los porcentajes de pago, la penalización de 0,5 % por semana, el tope del 10 %, la garantía de 6 meses, la retención del 5 % y el tamaño mínimo del grupo piloto son propuestas del equipo, sin datos del mercado.
-- Se omiten impuestos y retenciones, pólizas y garantías bancarias, las reglas de contratación pública que podrían aplicar a una universidad estatal y los detalles de propiedad intelectual de la legislación colombiana. Un contrato real los necesitaría.
-- Las fechas son las del calendario hipotético del cronograma.
+- Se omiten impuestos y retenciones, pólizas y garantías bancarias, las reglas de contratación pública que podrían aplicar a una universidad estatal y los detalles de propiedad intelectual de la legislación colombiana.
