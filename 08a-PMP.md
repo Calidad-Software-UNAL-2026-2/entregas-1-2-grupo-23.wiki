@@ -35,8 +35,6 @@ La norma exige que la firmen quienes revisan y aprueban el PMP.
 | 1.0 | 12 de diciembre del 2026 | Todas | Primera versión: consolida los Pasos 1 a 7 de la Entrega 1. No hay versiones anteriores. |
 | 2.0 | 12 de diciembre del 2026 | Portada; 1.2; 4.2 (reescrita); 6.5; 6.7; 8.6; 8.7; 8.8; 8.9; 10.1; 10.3; este historial | Entrega 2: incorpora el plan de calidad. Cierra la brecha del plan de mejora de procesos (4.2) con los KPI de los tres procesos críticos, el ciclo PDCA y las cinco prácticas de mejora continua; agrega a 6.5, 8.6, 8.7 y 8.9 las medidas de calidad de producto y de calidad en uso; incorpora al procedimiento de verificación el formulario de defecto que salió del ciclo PDCA; y agrega a 6.7 el formato de lecciones aprendidas. No cambia el cronograma, el presupuesto ni el contrato. |
 
-El historial de la página en la wiki conserva cada cambio con su autor y su fecha; la columna «Páginas o secciones cambiadas» de esta tabla debe coincidir con las diferencias entre las versiones de la wiki. Cada nueva revisión agrega una fila.
-
 ## Prefacio
 
 Este documento es el plan de gestión del proyecto SurgicalSim, que la consultora ejecutará para la Universidad Nacional de Medicina durante 12 meses. Describe qué se entrega, cómo se organiza el trabajo, cuánto cuesta, cuándo termina y cómo se controla. Está dirigido a tres lectores: el equipo de la consultora, que lo usa para trabajar; la Universidad, que lo usa para verificar lo que se le promete; y los evaluadores de la entrega, que lo usan para comprobar la aplicación de la norma. El contrato [[08b-Contrato]] fija los compromisos legales y económicos que este plan sostiene.
