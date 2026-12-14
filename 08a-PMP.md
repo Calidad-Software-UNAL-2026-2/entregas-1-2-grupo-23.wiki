@@ -13,7 +13,7 @@
 | Identificador y versión | PMP-SurgicalSim v2.0, actualización de la Entrega 2 (plan de calidad). La línea base de la Entrega 1 es la v1.0 |
 | Organización emisora | Consultora proveedora, Grupo 23 (curso de Calidad de Software, Universidad Nacional de Colombia, Sede Medellín, 2026-2) |
 | Cliente | Universidad Nacional de Medicina |
-| Fecha de emisión | Fecha de la primera publicación de esta página en la wiki (queda en el historial de la wiki) |
+| Fecha de emisión | 12 de diciembre del 2026 |
 
 ## Página de firmas
 
